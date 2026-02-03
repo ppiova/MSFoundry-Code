@@ -155,3 +155,12 @@ If authentication fails, verify:
 ## Notes
 - The workflow returns the **final output** of the multi‑agent pipeline.
 - To see per‑agent outputs, enable tracing/logs in Foundry.
+
+## Why global.json exists
+The [global.json](global.json) file pins the .NET SDK version used by this repo (10.0.102).
+It makes builds reproducible and prevents using a different SDK version by accident.
+
+## Latest .NET version (February 2026)
+- .NET Runtime: 10.0.2
+- .NET SDK: 10.0.102 (required for development)
+- Released on January 13, 2026
